@@ -42,7 +42,7 @@ $billingAddress = [
     'house_number' => '960',
     'zip'          => '78130',
     //'phone'        => '+380671234567',
-    'phone'        => '00000',
+    'phone'        => '+380000000000',
   
 ];
 

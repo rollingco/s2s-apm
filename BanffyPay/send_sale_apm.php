@@ -7,10 +7,10 @@ header('Content-Type: text/html; charset=utf-8');
 
 $PAYMENT_URL = 'https://api.leogcltd.com/post-va';
 
-$CLIENT_KEY = '5f306e12-0ff2-11f1-bac9-0a9a38974658';
+$CLIENT_KEY = '03983e00-f3bc-11f1-bc1c-724a63ba6170';
 //$CLIENT_KEY = '4ed6fd7a-a209-11f1-877a-c291b96363d5';
 //$CLIENT_KEY = '5f306ac0-0ff2-11f1-9be0-0a9a38974658';  //Test key
-$SECRET     = '976d5c5d5eacbab78288b12bb15178ba';
+$SECRET     = '78f1e747b31636e872762704e432ed5c';
 //$SECRET     = '1ea4b77691384267530a489cfbb8903b';
 //$CLIENT_KEY = 'bd059f56-e01a-11f0-835c-42fb5ea66c1c';
 //$SECRET     = '24907c0221dd485b8cd6ae936a9c3c01';
@@ -293,7 +293,7 @@ $COUNTRIES = [
     'payment_code' => '801',
     'providers' => [
       'mpesa-CD' => '243813456789',
-      'afrimoney-CD' => '',
+      'afrimoney-CD' => '243813456789',
       'airtel-CD' => '243973456789',
       'orange-CD' => '243893456789',
     ],
@@ -330,7 +330,7 @@ $DEFAULTS = [
   'payment_code'      => '501',
   'amount'            => '200.00',
   'email'             => 'customer@example.com',
-  'payer_first_name'  => 'John',
+  'payer_first_name'  => 'Johné',
   'payer_last_name'   => 'Doe',
 ];
 
