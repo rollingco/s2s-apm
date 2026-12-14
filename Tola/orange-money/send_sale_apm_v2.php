@@ -13,8 +13,8 @@ $PAYMENT_URL = 'https://api.leogcltd.com/post-va';
   $CLIENT_KEY = '01158d9a-9de6-11f0-ac32-ca759a298692';
   $SECRET     = '4b486f4c7bee7cb42ccca2a5a980910e';
 */
-$CLIENT_KEY  = '5f306e12-0ff2-11f1-bac9-0a9a38974658';
- $SECRET     = '976d5c5d5eacbab78288b12bb15178ba';
+$CLIENT_KEY  = '03983e00-f3bc-11f1-bc1c-724a63ba6170';
+ $SECRET     = '78f1e747b31636e872762704e432ed5c';
 
 $DEFAULTS = [
   //'brand'       => 'orange-money',
