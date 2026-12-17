@@ -15,7 +15,7 @@ $CLIENT_KEY  = '03983e00-f3bc-11f1-bc1c-724a63ba6170';
   $SECRET     = '78f1e747b31636e872762704e432ed5c';
 
 $DEFAULTS = [
-  'brand'       => 'afri-money',
+  'brand'       => 'lgc-afrimoney',
   'identifier'  => '111',
   'currency'    => 'SLE',
   'return_url'  => 'https://google.com',
